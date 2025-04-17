@@ -11,12 +11,4 @@ Docoteca é um aplicativo desenvolvido em Flutter (Dart) que funciona como um ca
 
 *     Avaliações e comentários dos usuários
 
-*     Modo claro/escuro
-
-*     Sugestões personalizadas
-
-*     Notificações de novos lançamentos
-
-*     Suporte multilíngue
-
 *     Consulta offline do catálogo
