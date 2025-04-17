@@ -92,13 +92,13 @@ Principais parâmetros:
 Esse Widget serve para colocar uma barra de navegação no fundo da pagina, essa barra é fixa no fundo e contém os ícones para navegação entre as telas principais.
 
 Principais parâmetros:
-# items: Lista de botões (icon e label).
-# currentIndex: Índice do item selecionado.
-# onTap: Função chamada ao tocar em um item.
-# type: Define o tipo (fixed ou shifting).
-# selectedItemColor: Cor do item selecionado.
-# unselectedItemColor: Cor dos itens não selecionados.
-# backgroundColor: Cor de fundo da barra.
-# elevation: Sombra da barra (profundidade).
+* items: Lista de botões (icon e label).
+* currentIndex: Índice do item selecionado.
+* onTap: Função chamada ao tocar em um item.
+* type: Define o tipo (fixed ou shifting).
+* selectedItemColor: Cor do item selecionado.
+* unselectedItemColor: Cor dos itens não selecionados.
+* backgroundColor: Cor de fundo da barra.
+* elevation: Sombra da barra (profundidade).
 
 
