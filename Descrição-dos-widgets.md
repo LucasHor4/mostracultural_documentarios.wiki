@@ -84,3 +84,21 @@ Principais parâmetros:
 * controller: Controla o texto exibido e permite edição.
 * decoration: Define estilo visual como borda, hint (texto de sugestão).
 * keyboardType: Define o tipo de teclado (numérico, texto, etc).
+
+
+***
+
+### 9 – BottonNavigationBar
+Esse Widget serve para colocar uma barra de navegação no fundo da pagina, essa barra é fixa no fundo e contém os ícones para navegação entre as telas principais.
+
+Principais parâmetros:
+# items: Lista de botões (icon e label).
+# currentIndex: Índice do item selecionado.
+# onTap: Função chamada ao tocar em um item.
+# type: Define o tipo (fixed ou shifting).
+# selectedItemColor: Cor do item selecionado.
+# unselectedItemColor: Cor dos itens não selecionados.
+# backgroundColor: Cor de fundo da barra.
+# elevation: Sombra da barra (profundidade).
+
+
