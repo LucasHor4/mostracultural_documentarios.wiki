@@ -11,7 +11,7 @@ Página principal do app:
 
 ![image](https://github.com/user-attachments/assets/57034bd4-3480-4eda-bab6-33402d70c009)
 
-Widgets: 
+Widgets: Text, Image, TextButton, IconButton, ListView, Container.
 
 
 Página de pesquisa por documentários: 
@@ -19,21 +19,21 @@ Página de pesquisa por documentários:
 
 ![image](https://github.com/user-attachments/assets/9e657b25-3cfc-487c-bd6b-169c85d7fa99)
 
-Widgets: 
+Widgets: Text, Image, TextButton, IconButton, ListView, Container.
 
 
 Página do usuário:
 
 ![image](https://github.com/user-attachments/assets/90dbc2d1-9e61-4e77-b267-ae971020ca11)
 
-Widgets: 
+Widgets: Text, Image, TextButton, IconButton, Container.
 
 
 Página de favoritos:
 
 ![image](https://github.com/user-attachments/assets/c1e46c29-fa9c-437d-a6c3-04c766147d77)
 
-Widgets:
+Widgets: TextButton, IconButton, Container.
 
 
 
