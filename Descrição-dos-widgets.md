@@ -1,4 +1,4 @@
-# Logo abaixo segue a legenda/descrição dos widgets apresentados no projeto, organizados de acordo da legenda enumerada do protótipo:
+# Logo abaixo segue a legenda/descrição dos widgets apresentados no projeto:
 
 ***
 
