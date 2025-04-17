@@ -43,7 +43,7 @@ Principais parâmetros:
 ***
 
 ### 5 – Container
-Simples e muito útil, um elemento de layout que permite posicionar outros widgets dentro dele, contando com personalizações como, preenchimento, altura e largura, margens e outras propriedades visuais. No app será usado em conjunto com o Text, para que o texto fique destacado com esse contêiner atrás dele.
+Simples e muito útil, um elemento de layout que permite posicionar outros widgets dentro dele, contando com personalizações como, preenchimento, altura e largura, margens e outras propriedades visuais. 
 
 Principais parâmetros:
 * child: Widget filho que o Container irá conter.
@@ -55,7 +55,7 @@ Principais parâmetros:
 ***
 
 ### 6 – ListView
-O ListView será de grande importância para o app, ele é usado para exibir uma lista de widgets, nesse caso haverá o Widget Text para que o usuário escolha o idioma que será utilizado no app, já que nosso app contará com 3 idiomas.
+O ListView será de grande importância para o app, ele é usado para exibir uma lista de widgets.
 
 Principais parâmetros:
 * children: Lista de widgets filhos a serem exibidos.
@@ -77,7 +77,7 @@ Principais parâmetros:
 ***
 
 ### 8 – TextField
-Esse Widget serve para entrada de texto da parte do usuário, necessário para a navegação no app e para pesquisa de praias e cidades litorâneas de São Paulo.
+Esse Widget serve para entrada de texto da parte do usuário.
 
 Principais parâmetros:
 * key: Um valor único para identificar o widget na árvore de widgets.
