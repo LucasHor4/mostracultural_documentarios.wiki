@@ -32,7 +32,7 @@ Principais parâmetros:
 
 ***
 
-### 6 – TextButton
+### 4 – TextButton
 Esse é a mesma proposta do IconButton, porém o seu conteúdo principal será um texto, e no nosso app servirá para acessar a pesquisa e as configurações.
 
 Principais parâmetros:
@@ -42,7 +42,7 @@ Principais parâmetros:
 
 ***
 
-### 7 – Container
+### 5 – Container
 Simples e muito útil, um elemento de layout que permite posicionar outros widgets dentro dele, contando com personalizações como, preenchimento, altura e largura, margens e outras propriedades visuais. No app será usado em conjunto com o Text, para que o texto fique destacado com esse contêiner atrás dele.
 
 Principais parâmetros:
@@ -54,7 +54,7 @@ Principais parâmetros:
 
 ***
 
-### 8 – ListView
+### 6 – ListView
 O ListView será de grande importância para o app, ele é usado para exibir uma lista de widgets, nesse caso haverá o Widget Text para que o usuário escolha o idioma que será utilizado no app, já que nosso app contará com 3 idiomas.
 
 Principais parâmetros:
@@ -65,7 +65,7 @@ Principais parâmetros:
 
 ***
 
-### 9 – AppBar
+### 7 – AppBar
 O AppBar é nada menos do que o cabeçalho do aplicativo, de grande importância para a navegação do usuário no app. Ele contará com outros Widgets como IconButton citado acima e o TextField, que será explicado abaixo.
 
 Principais parâmetros:
@@ -76,7 +76,7 @@ Principais parâmetros:
 
 ***
 
-### 10 – TextField
+### 8 – TextField
 Esse Widget serve para entrada de texto da parte do usuário, necessário para a navegação no app e para pesquisa de praias e cidades litorâneas de São Paulo.
 
 Principais parâmetros:
