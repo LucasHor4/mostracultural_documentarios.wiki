@@ -22,8 +22,8 @@ Principais parâmetros:
 
 ***
 
-### 5 – IconButton
-O IconButton é usado para criar um botão que exibe um ícone como seu conteúdo principal. No app será usado para voltar para a tela inicial dele.
+### 3 – IconButton
+O IconButton é usado para criar um botão que exibe um ícone como seu conteúdo principal. No app será usado para voltar para editar a imagem de perfil do usuário e para retomar a m documentário que estava assistindo.
 
 Principais parâmetros:
 * icon: Widget do ícone exibido no botão.
@@ -33,7 +33,7 @@ Principais parâmetros:
 ***
 
 ### 6 – TextButton
-Esse é a mesma proposta do IconButton, porém o seu conteúdo principal será um texto, e no nosso app terá a mesma funcionalidade do anterior, alternar entre telas do app.
+Esse é a mesma proposta do IconButton, porém o seu conteúdo principal será um texto, e no nosso app servirá para acessar a pesquisa e as configurações.
 
 Principais parâmetros:
 * onPressed: Função chamada quando o botão é pressionado.
