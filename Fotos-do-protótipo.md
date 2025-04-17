@@ -1,0 +1,21 @@
+Página inicial do app:
+
+![image](https://github.com/user-attachments/assets/26c6377a-44c6-4c0e-8804-241f073a3285)
+
+
+Página principal do app:
+
+![image](https://github.com/user-attachments/assets/6c673cf5-1183-41b7-9614-85c23bf56676)
+
+
+Página de pesquisa por documentários: 
+
+![image](https://github.com/user-attachments/assets/e2cc63df-1747-4c1e-bdf0-eab470730ab1)
+
+
+Página do usuário:
+
+![image](https://github.com/user-attachments/assets/5ba3bd24-e899-4b57-a01c-4735c3954047)
+
+
+
